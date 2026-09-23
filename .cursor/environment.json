@@ -1,0 +1,17 @@
+{
+  "name": "nashrepo Iris ML",
+  "install": "./scripts/cloud-agent-install.sh",
+  "terminals": [
+    {
+      "name": "api",
+      "command": ".venv/bin/uvicorn src.ml.app:app --host 0.0.0.0 --port 8000",
+      "description": "Serves the Iris classifier web UI and JSON API on port 8000."
+    }
+  ],
+  "ports": [
+    {
+      "name": "Iris classifier web app",
+      "port": 8000
+    }
+  ]
+}
