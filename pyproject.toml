@@ -1,0 +1,10 @@
+[project]
+name = "nashrepo-iris-ml"
+version = "1.0.0"
+description = "Iris species classifier: scikit-learn training pipeline + FastAPI serving app"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-q"
